@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Untreated E-Waste | Save Our Planet</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box;scroll-behavior:smooth}
+body{font-family:Arial,sans-serif;background:#07140f;color:white;line-height:1.7}
+header{position:sticky;top:0;z-index:1000;background:#0d241a;padding:17px 7%;display:flex;justify-content:space-between;align-items:center}
+.logo{font-size:25px;color:#35e68b;font-weight:bold}
+nav{display:flex;gap:20px;flex-wrap:wrap}
+nav a{color:white;text-decoration:none;font-size:14px;transition:.3s}
+nav a:hover{color:#35e68b}
+.hero{min-height:90vh;display:flex;align-items:center;padding:70px 8%;background:linear-gradient(90deg,rgba(0,0,0,.9),rgba(0,0,0,.35)),url("https://images.unsplash.com/photo-1605600659873-d808a13e4d9a?auto=format&fit=crop&w=1800&q=85") center/cover no-repeat}
+.hero-content{max-width:750px}
+.hero h1{font-size:clamp(38px,6vw,68px);line-height:1.2;margin-bottom:20px}
+.hero h1 span{color:#35e68b}
+.hero p{font-size:19px;color:#ddd;margin-bottom:30px}
+.btn{display:inline-block;padding:14px 28px;background:#35e68b;color:#07140f;text-decoration:none;border-radius:6px;font-weight:bold;transition:.3s}
+.btn:hover{background:white;transform:translateY(-4px)}
+section{padding:85px 8%}
+.section-title{font-size:38px;color:#35e68b;text-align:center;margin-bottom:35px}
+.description{max-width:900px;margin:auto;text-align:center;color:#ccc;font-size:17px}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:25px;margin-top:45px}
+.card{background:#112b20;border:1px solid #24513b;padding:28px;border-radius:12px;transition:.3s}
+.card:hover{transform:translateY(-9px);border-color:#35e68b;box-shadow:0 10px 25px #0005}
+.icon{font-size:40px;margin-bottom:12px}
+.card h3{color:#35e68b;margin-bottom:12px}
+.card p{color:#ccc}
+.image-section{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:25px;margin-top:40px}
+.image-section img{width:100%;height:240px;object-fit:cover;border-radius:12px;transition:.4s}
+.image-section img:hover{transform:scale(1.03)}
+.stats{background:#0d241a}
+.stat{text-align:center;padding:25px}
+.stat h2{color:#35e68b;font-size:45px}
+.stat p{color:#ccc}
+.action{background:linear-gradient(120deg,#123b27,#07140f);text-align:center}
+.action p{max-width:800px;margin:auto;color:#ddd}
+.quiz-box{max-width:700px;margin:35px auto 0;background:#112b20;border:1px solid #24513b;padding:30px;border-radius:12px}
+.quiz-box h3{margin-bottom:20px}
+.quiz-box button{width:100%;padding:14px;margin:9px 0;background:#1c4932;color:white;border:1px solid #35e68b;border-radius:7px;cursor:pointer;font-size:15px;transition:.3s}
+.quiz-box button:hover{background:#35e68b;color:black}
+#result{color:#35e68b;margin-top:20px;font-weight:bold}
+footer{background:#030b07;padding:35px 8%;text-align:center;color:#aaa}
+footer h2{color:#35e68b;margin-bottom:10px}
+.reveal{opacity:0;transform:translateY(35px);transition:all .8s ease}
+.reveal.active{opacity:1;transform:translateY(0)}
+.top-btn{position:fixed;right:22px;bottom:22px;background:#35e68b;color:#07140f;border:none;padding:12px 16px;border-radius:50%;font-size:20px;cursor:pointer;display:none;z-index:999}
+@media(max-width:768px){header{flex-direction:column;gap:15px}nav{justify-content:center;gap:12px}nav a{font-size:12px}.hero{min-height:75vh}section{padding:60px 6%}.section-title{font-size:30px}}
+</style>
+</head>
+<body>
+<header>
+<div class="logo">♻ E-WASTE ALERT</div>
+<nav>
+<a href="#home">Home</a><a href="#about">About</a><a href="#causes">Causes</a><a href="#impacts">Impacts</a><a href="#statistics">Statistics</a><a href="#solutions">Solutions</a><a href="#quiz">Quiz</a>
+</nav>
+</header>
+<div class="hero" id="home">
+<div class="hero-content">
+<h1>UNTREATED <span>E-WASTE</span><br>THE HIDDEN CRISIS</h1>
+<p>Electronic waste is silently damaging our environment. Every discarded phone, computer and battery adds to a growing global problem. Let's understand it and act now.</p>
+<a href="#about" class="btn">EXPLORE THE PROBLEM →</a>
+</div>
+</div>
+<section id="about" class="reveal">
+<h2 class="section-title">What Is Untreated E-Waste?</h2>
+<p class="description">Electronic waste, or e-waste, refers to discarded electrical and electronic equipment. Untreated e-waste is waste that is dumped, burned, dismantled or processed without adequate environmental and safety controls. It may release hazardous substances and pollute our surroundings.</p>
+<div class="cards">
+<div class="card"><div class="icon">📱</div><h3>Mobile Phones</h3><p>Old smartphones contain circuit boards, batteries and metals that need responsible recycling.</p></div>
+<div class="card"><div class="icon">💻</div><h3>Computers &amp; Laptops</h3><p>Discarded computers contain valuable materials and components that require safe treatment.</p></div>
+<div class="card"><div class="icon">📺</div><h3>Televisions</h3><p>Old televisions can contain hazardous materials that should not enter ordinary waste streams.</p></div>
+</div>
+<div class="image-section">
+<img src="https://images.unsplash.com/photo-1581092160607-ee22621dd758?w=700" alt="Electronic equipment">
+<img src="https://images.unsplash.com/photo-1550009158-9ebf69173e03?w=700" alt="Electronic devices">
+<img src="https://images.unsplash.com/photo-1518770660439-4636190af475?w=700" alt="Electronic circuit board">
+</div>
+</section>
+<section id="causes" class="reveal">
+<h2 class="section-title">Major Causes of E-Waste</h2>
+<div class="cards">
+<div class="card"><div class="icon">⚡</div><h3>Rapid Technology</h3><p>Frequent technological upgrades encourage people to replace electronic products.</p></div>
+<div class="card"><div class="icon">🛒</div><h3>Overconsumption</h3><p>Increasing demand for electronic devices creates more waste.</p></div>
+<div class="card"><div class="icon">🔋</div><h3>Short Product Lifespan</h3><p>Some products are discarded even when they can still be repaired or reused.</p></div>
+<div class="card"><div class="icon">🚯</div><h3>Improper Disposal</h3><p>Lack of awareness and inadequate collection systems lead to unsafe disposal.</p></div>
+</div>
+</section>
+<section id="impacts" class="reveal">
+<h2 class="section-title">Environmental &amp; Health Impacts</h2>
+<div class="cards">
+<div class="card"><div class="icon">🌱</div><h3>Soil Pollution</h3><p>Hazardous substances can contaminate soil and affect plant growth and ecosystems.</p></div>
+<div class="card"><div class="icon">💧</div><h3>Water Pollution</h3><p>Improper disposal can allow toxic substances to enter groundwater and waterways.</p></div>
+<div class="card"><div class="icon">🌫️</div><h3>Air Pollution</h3><p>Open burning of electronic waste can release harmful fumes and toxic pollutants.</p></div>
+<div class="card"><div class="icon">🫁</div><h3>Human Health</h3><p>Exposure to lead, mercury and other hazardous substances can harm human health.</p></div>
+</div>
+</section>
+<section id="statistics" class="stats reveal">
+<h2 class="section-title">Global E-Waste Statistics</h2>
+<p class="description">E-waste is one of the world's fastest-growing waste streams. Global production is increasing faster than formal collection and recycling efforts.</p>
+<div class="cards">
+<div class="stat"><h2>62M</h2><p>Metric tonnes generated globally in 2022</p></div>
+<div class="stat"><h2>22.3%</h2><p>Documented formal collection and recycling rate in 2022</p></div>
+<div class="stat"><h2>82M</h2><p>Projected metric tonnes by 2030</p></div>
+</div>
+<p class="description" style="font-size:13px;margin-top:20px">Source: Global E-waste Monitor 2024, UNITAR and ITU.</p>
+</section>
+<section id="solutions" class="reveal">
+<h2 class="section-title">Solutions to E-Waste</h2>
+<div class="cards">
+<div class="card"><div class="icon">♻️</div><h3>Recycle</h3><p>Send unwanted electronics to authorized e-waste collection and recycling facilities.</p></div>
+<div class="card"><div class="icon">🔧</div><h3>Repair</h3><p>Repair damaged electronics instead of immediately replacing them.</p></div>
+<div class="card"><div class="icon">🤝</div><h3>Reuse</h3><p>Donate or resell working electronic devices responsibly.</p></div>
+<div class="card"><div class="icon">🌍</div><h3>Spread Awareness</h3><p>Educate people about the dangers of untreated electronic waste.</p></div>
+</div>
+</section>
+<section class="action reveal">
+<h2 class="section-title">Be Part of the Solution!</h2>
+<p>Protecting our environment starts with small actions. Reduce unnecessary purchases, reuse devices, repair electronics and recycle them responsibly. Together, we can build a cleaner and greener future.</p><br>
+<a href="#quiz" class="btn">TEST YOUR KNOWLEDGE</a>
+</section>
+<section id="quiz" class="reveal">
+<h2 class="section-title">E-Waste Awareness Quiz</h2>
+<div class="quiz-box">
+<h3 id="question">Question 1: What is the safest way to dispose of old electronics?</h3>
+<div id="answers"></div>
+<p id="result"></p><p id="score"></p>
+<button id="next" onclick="nextQuestion()" style="display:none">Next Question →</button>
+</div>
+</section>
+<footer>
+<h2>♻ E-WASTE ALERT</h2>
+<p>Technology should make our future better, not pollute it.</p>
+<p>Reduce • Reuse • Repair • Recycle</p><br>
+<p>© 2026 E-Waste Awareness Project | All Rights Reserved</p>
+</footer>
+<button class="top-btn" id="topBtn" onclick="topFunction()">↑</button>
+<script>
+const observer = new IntersectionObserver(entries => {
+ entries.forEach(entry => { if(entry.isIntersecting) entry.target.classList.add("active"); });
+});
+document.querySelectorAll(".reveal").forEach(element => observer.observe(element));
+const topBtn=document.getElementById("topBtn");
+window.onscroll=function(){topBtn.style.display=document.documentElement.scrollTop>300?"block":"none";};
+function topFunction(){window.scrollTo({top:0,behavior:"smooth"});}
+const questions=[
+{question:"1. What is the safest way to dispose of old electronics?",answers:["A. Throw them in regular garbage","B. Give them to an authorized e-waste recycler","C. Burn them"],correct:1},
+{question:"2. Which of these is an example of e-waste?",answers:["A. Old smartphone","B. Fresh vegetables","C. Paper bag"],correct:0},
+{question:"3. Which pollutant may be found in electronic waste?",answers:["A. Oxygen","B. Lead","C. Pure water"],correct:1},
+{question:"4. What is the best way to reduce e-waste?",answers:["A. Buy new devices every month","B. Throw devices into rivers","C. Repair and reuse electronics"],correct:2},
+{question:"5. What does recycling help us recover?",answers:["A. Valuable materials","B. More pollution","C. Toxic smoke"],correct:0}
+];
+let currentQuestion=0,totalScore=0,answered=false;
+function loadQuestion(){
+ answered=false;
+ document.getElementById("question").innerText=questions[currentQuestion].question;
+ const answerDiv=document.getElementById("answers");answerDiv.innerHTML="";
+ questions[currentQuestion].answers.forEach((item,index)=>{
+  const btn=document.createElement("button");btn.innerText=item;btn.onclick=()=>answer(index);answerDiv.appendChild(btn);
+ });
+ document.getElementById("result").innerText="";
+ document.getElementById("score").innerText="Question "+(currentQuestion+1)+" of "+questions.length;
+ document.getElementById("next").style.display="none";
+}
+function answer(selected){
+ if(answered)return;answered=true;
+ const correct=questions[currentQuestion].correct;
+ const buttons=document.querySelectorAll("#answers button");
+ if(selected===correct){totalScore++;document.getElementById("result").innerText="✓ Correct answer! Well done.";}
+ else{document.getElementById("result").innerText="✗ Incorrect! "+questions[currentQuestion].answers[correct];}
+ buttons.forEach((button,index)=>{button.disabled=true;if(index===correct)button.style.background="#23864d";});
+ document.getElementById("next").style.display="block";
+}
+function nextQuestion(){
+ currentQuestion++;
+ if(currentQuestion<questions.length)loadQuestion();
+ else document.querySelector(".quiz-box").innerHTML="<h2>Quiz Completed!</h2><h3>Your Score: "+totalScore+" / "+questions.length+"</h3><p>Thank you for learning about e-waste!</p><br><button onclick='location.reload()'>Try Again</button>";
+}
+loadQuestion();
+</script>
+</body>
+</html>
